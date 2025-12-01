@@ -1,0 +1,69 @@
+{
+  "dataset": "users_table_demo",
+  "timestamp": "2025-12-01T16:33:37.369382",
+  "results": [
+    {
+      "name": "row_count_range_5_1000",
+      "description": "Row count between 5 and 1000",
+      "severity": "error",
+      "passed": 1,
+      "details": {
+        "actual_count": 6,
+        "expected_range": "5-1000",
+        "status": "pass"
+      },
+      "timestamp": "2025-12-01T16:33:37.362641"
+    },
+    {
+      "name": "no_nulls_user_id-username-email",
+      "description": "Columns ['user_id', 'username', 'email'] should have no nulls",
+      "severity": "error",
+      "passed": 0,
+      "details": {
+        "null_counts": {
+          "user_id": 0,
+          "username": 0,
+          "email": 1
+        }
+      },
+      "timestamp": "2025-12-01T16:33:37.363642"
+    },
+    {
+      "name": "unique_user_id",
+      "description": "Column user_id unique",
+      "severity": "error",
+      "passed": 1,
+      "details": {
+        "total_rows": 6,
+        "unique_values": 6,
+        "duplicate_count": 0
+      },
+      "timestamp": "2025-12-01T16:33:37.363642"
+    },
+    {
+      "name": "range_age_0_120",
+      "description": "age values between 0 and 120",
+      "severity": "error",
+      "passed": "False",
+      "details": {
+        "expected_range": "0-120",
+        "actual_range": "-5-150",
+        "values_below_min": 1,
+        "values_above_max": 1
+      },
+      "timestamp": "2025-12-01T16:33:37.366353"
+    },
+    {
+      "name": "fk_department_id_references_dept_id",
+      "description": "Foreign key department_id -> dept_id",
+      "severity": "error",
+      "passed": 0,
+      "details": {
+        "total_distinct_values": 4,
+        "orphaned_count": 1,
+        "orphaned_sample": "[99]"
+      },
+      "timestamp": "2025-12-01T16:33:37.367372"
+    }
+  ]
+}
